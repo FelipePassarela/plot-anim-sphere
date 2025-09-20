@@ -1,0 +1,19 @@
+[project]
+name = "plot-anim-sphere"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "FelipePassarela", email = "126916744+FelipePassarela@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.6",
+]
+
+[project.scripts]
+plot-sphere = "plot_anim_sphere.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
